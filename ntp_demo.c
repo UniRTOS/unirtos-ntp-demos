@@ -18,6 +18,7 @@
 #include "qosa_log.h"
 #include "qosa_rtc.h"
 #include "qcm_ntp_app.h"
+#include "unirtos_app_init_registry.h"
 #if (defined(CONFIG_QOSA_BK7238_PLATFORM_FUNC) ||defined(CONFIG_QOSA_BK7258_PLATFORM_FUNC) || defined(CONFIG_QOSA_ECR6600_PLATFORM_FUNC)) 
 #include "qosa_wlan.h"
 #endif
